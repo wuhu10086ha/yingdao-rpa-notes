@@ -14,6 +14,7 @@
 | id | 级别 | 章节 | 主题 | 标签 | 文件 |
 |---|---|---|---|---|---|
 | 01 | 中级 | 企业级案例 | 订单信息审核 | Excel循环、网页登录、元素泛化、条件分支、确认发货、数据回写 | [notes/01-order-information-audit.md](notes/01-order-information-audit.md) |
+| 02 | 中级 | 企业级案例 | 需求文档与流程图 | 需求分析、流程图、分支定义、处理结果列、手动走查 | [notes/02-demand-and-flowchart.md](notes/02-demand-and-flowchart.md) |
 
 ## 约定
 
