@@ -16,18 +16,86 @@
   "entry_points": {
     "agents_guide": "AGENTS.md",
     "general_experience": "reference/general-experience.md",
-    "exam_speed_playbook": "reference/exam-speed-playbook.md",
-    "course_outline_enterprise_case": "reference/course-outline-enterprise-case.md"
+    "exam_speed_playbook": "reference/exam-speed-playbook.md"
   },
   "name": "yingdao-rpa-notes",
   "notes": [
     {
-      "chapter": "企业级案例",
       "id": "01",
+      "title": "中级-企业级案例-课程介绍（PPT+思维导图）",
+      "level": "中级",
+      "chapter": "企业级案例-第1章",
+      "topic": "课程大纲与案例方法论",
+      "path": "notes/01-course-intro-enterprise-case.md",
+      "source_type": "课程附件 PPT+思维导图",
+      "source_duration": "27页课件+1张思维导图",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "课程大纲",
+        "需求分析",
+        "流程图",
+        "调试",
+        "稳定性",
+        "效率"
+      ],
+      "prerequisites": [],
+      "outcome": "理解企业级案例四关结构、实操四部曲与流程搭建三重境界"
+    },
+    {
+      "id": "02",
+      "title": "中级-企业级案例-订单信息审核【需求文档&流程图】",
+      "level": "中级",
+      "chapter": "企业级案例-第2章",
+      "topic": "需求文档与流程图",
+      "path": "notes/02-demand-and-flowchart.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "10分04秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "需求分析",
+        "流程图",
+        "订单信息审核",
+        "分支定义",
+        "处理结果列",
+        "手动走查"
+      ],
+      "prerequisites": [
+        "订单源数据.xlsx",
+        "影刀商城订单管理"
+      ],
+      "outcome": "读懂需求文档八步与四种订单分支定义，能在搭建前把回写列、分支文字和范围边界定版"
+    },
+    {
+      "id": "03",
+      "title": "中级-企业级案例-订单信息审核【流程图】",
+      "level": "中级",
+      "chapter": "企业级案例-第3章",
+      "topic": "流程图绘制",
+      "path": "notes/03-flowchart-drawing.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "6分57秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "流程图",
+        "需求文档",
+        "分支定义",
+        "循环结构",
+        "判断顺序",
+        "订单信息审核"
+      ],
+      "prerequisites": [
+        "第2章 需求文档",
+        "订单源数据.xlsx"
+      ],
+      "outcome": "把需求文档翻译成流程图：主干、循环回边、三级判断顺序和四种分类定版"
+    },
+    {
+      "chapter": "企业级案例-第4章",
+      "id": "04",
       "learned_at": "2026-12-17",
       "level": "中级",
       "outcome": "逐单查询订单状态，按四种分支确认发货并回写处理结果与商品/金额/日期",
-      "path": "notes/01-order-information-audit.md",
+      "path": "notes/04-order-information-audit.md",
       "prerequisites": [
         "需求文档",
         "流程图",
@@ -47,30 +115,6 @@
       ],
       "title": "中级-企业级案例-订单信息审核",
       "topic": "订单信息审核"
-    },
-    {
-      "id": "02",
-      "title": "中级-企业级案例-订单信息审核【需求文档&流程图】",
-      "level": "中级",
-      "chapter": "企业级案例",
-      "topic": "需求文档与流程图",
-      "path": "notes/02-demand-and-flowchart.md",
-      "source_type": "课程讲解视频",
-      "source_duration": "10分04秒",
-      "learned_at": "2026-12-17",
-      "tags": [
-        "需求分析",
-        "流程图",
-        "订单信息审核",
-        "分支定义",
-        "处理结果列",
-        "手动走查"
-      ],
-      "prerequisites": [
-        "订单源数据.xlsx",
-        "影刀商城订单管理"
-      ],
-      "outcome": "读懂需求文档八步与四种订单分支定义，能在搭建前把回写列、分支文字和范围边界定版"
     }
   ]
 }

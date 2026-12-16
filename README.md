@@ -7,14 +7,16 @@
 1. 先读 [`AGENTS.md`](AGENTS.md)：本库的阅读顺序、约定和更新规则。
 2. 再读 [`index.json`](index.json)：机器可读的笔记清单（id、标题、级别、标签、文件路径）。
 3. 按标签/主题匹配到具体笔记后，读 `notes/` 下对应文件；每篇笔记头部有 YAML frontmatter（级别、章节、标签、前置条件、产出）。
-4. 跨章节通用套路在 [`reference/general-experience.md`](reference/general-experience.md)；限时考试打法在 [`reference/exam-speed-playbook.md`](reference/exam-speed-playbook.md)；课程大纲在 [`reference/course-outline-enterprise-case.md`](reference/course-outline-enterprise-case.md)。
+4. 跨章节通用套路在 [`reference/general-experience.md`](reference/general-experience.md)；限时考试打法在 [`reference/exam-speed-playbook.md`](reference/exam-speed-playbook.md)。
 
 ## 笔记索引
 
 | id | 级别 | 章节 | 主题 | 标签 | 文件 |
 |---|---|---|---|---|---|
-| 01 | 中级 | 企业级案例 | 订单信息审核 | Excel循环、网页登录、元素泛化、条件分支、确认发货、数据回写 | [notes/01-order-information-audit.md](notes/01-order-information-audit.md) |
-| 02 | 中级 | 企业级案例 | 需求文档与流程图 | 需求分析、流程图、分支定义、处理结果列、手动走查 | [notes/02-demand-and-flowchart.md](notes/02-demand-and-flowchart.md) |
+| 01 | 中级 | 企业级案例-第1章 | 课程介绍（PPT+思维导图） | 课程大纲、需求分析、稳定性 | [notes/01-course-intro-enterprise-case.md](notes/01-course-intro-enterprise-case.md) |
+| 02 | 中级 | 企业级案例-第2章 | 订单信息审核【需求文档&流程图】 | 需求定版、分支定义、回写列 | [notes/02-demand-and-flowchart.md](notes/02-demand-and-flowchart.md) |
+| 03 | 中级 | 企业级案例-第3章 | 订单信息审核【流程图】 | 流程图、判断顺序、循环结构 | [notes/03-flowchart-drawing.md](notes/03-flowchart-drawing.md) |
+| 04 | 中级 | 企业级案例-第4章 | 订单信息审核【搭建】 | Excel循环、网页登录、元素泛化、条件分支、确认发货、数据回写 | [notes/04-order-information-audit.md](notes/04-order-information-audit.md) |
 
 ## 约定
 
