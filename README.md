@@ -20,6 +20,7 @@
 | 05 | 中级 | 企业级案例-第5章 | 订单信息审核【封装&调试】 | 封装、子流程、全局变量、调试 | [notes/05-encapsulation-and-debugging.md](notes/05-encapsulation-and-debugging.md) |
 | 06 | 中级 | 企业级案例-第6章 | 订单信息审核【让机器人更稳定】 | 异常处理、TryCatch、重试 | [notes/06-make-robot-stable.md](notes/06-make-robot-stable.md) |
 | 07 | 中级 | 企业级案例-第7章 | 订单信息审核【让机器人更高效】 | 断点续跑、退出循环、延迟优化 | [notes/07-make-robot-faster.md](notes/07-make-robot-faster.md) |
+| 08 | 中级 | 稳定元素-PART01导入 | 我们需要稳定的元素 | 元素定位、稳定性 | [notes/08-stable-elements-intro.md](notes/08-stable-elements-intro.md) |
 
 ## 约定
 

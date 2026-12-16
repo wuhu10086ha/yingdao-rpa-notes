@@ -179,6 +179,26 @@
         "第6章 让机器人更稳定"
       ],
       "outcome": "重试成功即退出、跳过已处理行断点续跑、砍执行后延迟保留等待兜底"
+    },
+    {
+      "id": "08",
+      "title": "我们需要稳定的元素【课程导入】",
+      "level": "中级",
+      "chapter": "稳定元素-PART01导入",
+      "topic": "元素定位稳定性",
+      "path": "notes/08-stable-elements-intro.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "1分03秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "元素定位",
+        "稳定性",
+        "匹配多个元素"
+      ],
+      "prerequisites": [
+        "第4章 搭建实操"
+      ],
+      "outcome": "区分找不到元素与匹配多个元素两类错误及处理方向"
     }
   ]
 }
