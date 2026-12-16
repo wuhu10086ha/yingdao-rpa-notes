@@ -1,0 +1,27 @@
+# yingdao-rpa-notes
+
+影刀 RPA 课程学习笔记库。逐章学习课程视频后沉淀的结构化笔记，供人和 AI agent 检索复用：做同类操作题时，先查本库的指令清单、元素捕获方法和分支逻辑，再动手搭建。
+
+## 给 agent 的入口
+
+1. 先读 [`AGENTS.md`](AGENTS.md)：本库的阅读顺序、约定和更新规则。
+2. 再读 [`index.json`](index.json)：机器可读的笔记清单（id、标题、级别、标签、文件路径）。
+3. 按标签/主题匹配到具体笔记后，读 `notes/` 下对应文件；每篇笔记头部有 YAML frontmatter（级别、章节、标签、前置条件、产出）。
+4. 跨章节通用套路在 [`reference/general-experience.md`](reference/general-experience.md)。
+
+## 笔记索引
+
+| id | 级别 | 章节 | 主题 | 标签 | 文件 |
+|---|---|---|---|---|---|
+| 01 | 中级 | 企业级案例 | 订单信息审核 | Excel循环、网页登录、元素泛化、条件分支、确认发货、数据回写 | [notes/01-order-information-audit.md](notes/01-order-information-audit.md) |
+
+## 约定
+
+- 搭建路线：手动拖影刀标准指令，**不用 AI 流程助手**（课程本身也是手动路线）。
+- 笔记不记录任何账号密码；练习账号只在登录时从题面获取。
+- 视频完整案例常比操作题范围大（钉钉通知、拆分 Sheet、邮件等），笔记中标注为「视频独有」的内容不要加进操作题流程。
+- 每篇笔记包含：视频概况、完整指令清单（名称/参数/变量/元素捕获与泛化/时间戳）、分支逻辑、易错点、与操作题的范围差异、验证预期。
+
+## 更新方式
+
+每学一章新视频：新增一篇 `notes/序号-英文slug.md`（带 frontmatter），更新 `index.json` 和上表，把跨章节经验提炼进 `reference/general-experience.md`。
