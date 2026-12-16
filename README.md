@@ -17,6 +17,7 @@
 | 02 | 中级 | 企业级案例-第2章 | 订单信息审核【需求文档&流程图】 | 需求定版、分支定义、回写列 | [notes/02-demand-and-flowchart.md](notes/02-demand-and-flowchart.md) |
 | 03 | 中级 | 企业级案例-第3章 | 订单信息审核【流程图】 | 流程图、判断顺序、循环结构 | [notes/03-flowchart-drawing.md](notes/03-flowchart-drawing.md) |
 | 04 | 中级 | 企业级案例-第4章 | 订单信息审核【搭建】 | Excel循环、网页登录、元素泛化、条件分支、确认发货、数据回写 | [notes/04-order-information-audit.md](notes/04-order-information-audit.md) |
+| 05 | 中级 | 企业级案例-第5章 | 订单信息审核【封装&调试】 | 封装、子流程、全局变量、调试 | [notes/05-encapsulation-and-debugging.md](notes/05-encapsulation-and-debugging.md) |
 
 ## 约定
 

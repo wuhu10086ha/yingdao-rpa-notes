@@ -115,6 +115,28 @@
       ],
       "title": "中级-企业级案例-订单信息审核",
       "topic": "订单信息审核"
+    },
+    {
+      "id": "05",
+      "title": "中级-企业级案例-订单信息审核【封装&调试】",
+      "level": "中级",
+      "chapter": "企业级案例-第5章",
+      "topic": "子流程封装与整跑调试",
+      "path": "notes/05-encapsulation-and-debugging.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "7分14秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "封装",
+        "子流程",
+        "全局变量",
+        "流程参数",
+        "调试"
+      ],
+      "prerequisites": [
+        "第4章 搭建实操"
+      ],
+      "outcome": "把跑通的流程按阶段封装子流程，正确处理参数与全局变量并整跑验证"
     }
   ]
 }
