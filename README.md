@@ -7,7 +7,7 @@
 1. 先读 [`AGENTS.md`](AGENTS.md)：本库的阅读顺序、约定和更新规则。
 2. 再读 [`index.json`](index.json)：机器可读的笔记清单（id、标题、级别、标签、文件路径）。
 3. 按标签/主题匹配到具体笔记后，读 `notes/` 下对应文件；每篇笔记头部有 YAML frontmatter（级别、章节、标签、前置条件、产出）。
-4. 跨章节通用套路在 [`reference/general-experience.md`](reference/general-experience.md)。
+4. 跨章节通用套路在 [`reference/general-experience.md`](reference/general-experience.md)；限时考试打法在 [`reference/exam-speed-playbook.md`](reference/exam-speed-playbook.md)；课程大纲在 [`reference/course-outline-enterprise-case.md`](reference/course-outline-enterprise-case.md)。
 
 ## 笔记索引
 
