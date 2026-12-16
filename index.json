@@ -199,6 +199,85 @@
         "第4章 搭建实操"
       ],
       "outcome": "区分找不到元素与匹配多个元素两类错误及处理方向"
+    },
+    {
+      "id": "09",
+      "title": "我们需要稳定的元素【元素是如何被定位的】",
+      "level": "中级",
+      "chapter": "稳定元素-PART01",
+      "topic": "DOM节点定位",
+      "path": "notes/09-how-elements-found-on-web.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "2分10秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "DOM",
+        "元素定位"
+      ],
+      "prerequisites": [
+        "08 稳定元素导入"
+      ],
+      "outcome": "理解元素靠DOM节点定位，同构结构靠差异属性区分"
+    },
+    {
+      "id": "10",
+      "title": "我们需要稳定的元素【层级路径与属性】",
+      "level": "中级",
+      "chapter": "稳定元素-PART01",
+      "topic": "层级路径与属性限制",
+      "path": "notes/10-element-path-and-attributes.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "7分28秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "层级路径",
+        "属性",
+        "开发者工具"
+      ],
+      "prerequisites": [
+        "09 DOM定位"
+      ],
+      "outcome": "精确定位=层级路径缩小范围+属性限制唯一锁定"
+    },
+    {
+      "id": "11",
+      "title": "我们需要稳定的元素【路径+限制条件】",
+      "level": "中级",
+      "chapter": "稳定元素-PART01",
+      "topic": "innerText与index",
+      "path": "notes/11-element-path-and-conditions.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "9分04秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "innerText",
+        "index",
+        "元素编辑器"
+      ],
+      "prerequisites": [
+        "10 层级路径"
+      ],
+      "outcome": "用innerText/index收窄多匹配，F7校验唯一"
+    },
+    {
+      "id": "12",
+      "title": "我们需要稳定的元素【智能元素】",
+      "level": "中级",
+      "chapter": "稳定元素-PART01",
+      "topic": "通用路径与限制条件",
+      "path": "notes/12-smart-element-path-constraints.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "8分12秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "智能元素",
+        "通用路径",
+        "限制条件"
+      ],
+      "prerequisites": [
+        "11 路径+限制条件"
+      ],
+      "outcome": "稳定元素=通用路径(可跳节点)+限制条件，校验唯一再保存"
     }
   ]
 }

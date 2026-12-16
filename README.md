@@ -21,6 +21,10 @@
 | 06 | 中级 | 企业级案例-第6章 | 订单信息审核【让机器人更稳定】 | 异常处理、TryCatch、重试 | [notes/06-make-robot-stable.md](notes/06-make-robot-stable.md) |
 | 07 | 中级 | 企业级案例-第7章 | 订单信息审核【让机器人更高效】 | 断点续跑、退出循环、延迟优化 | [notes/07-make-robot-faster.md](notes/07-make-robot-faster.md) |
 | 08 | 中级 | 稳定元素-PART01导入 | 我们需要稳定的元素 | 元素定位、稳定性 | [notes/08-stable-elements-intro.md](notes/08-stable-elements-intro.md) |
+| 09 | 中级 | 稳定元素-PART01 | 元素是如何被定位的 | DOM、元素定位 | [notes/09-how-elements-found-on-web.md](notes/09-how-elements-found-on-web.md) |
+| 10 | 中级 | 稳定元素-PART01 | 层级路径与属性 | 层级路径、属性 | [notes/10-element-path-and-attributes.md](notes/10-element-path-and-attributes.md) |
+| 11 | 中级 | 稳定元素-PART01 | 路径+限制条件 | innerText、index | [notes/11-element-path-and-conditions.md](notes/11-element-path-and-conditions.md) |
+| 12 | 中级 | 稳定元素-PART01 | 智能元素 | 通用路径、限制条件 | [notes/12-smart-element-path-constraints.md](notes/12-smart-element-path-constraints.md) |
 
 ## 约定
 
