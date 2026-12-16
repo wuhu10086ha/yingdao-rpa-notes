@@ -18,6 +18,8 @@
 | 03 | 中级 | 企业级案例-第3章 | 订单信息审核【流程图】 | 流程图、判断顺序、循环结构 | [notes/03-flowchart-drawing.md](notes/03-flowchart-drawing.md) |
 | 04 | 中级 | 企业级案例-第4章 | 订单信息审核【搭建】 | Excel循环、网页登录、元素泛化、条件分支、确认发货、数据回写 | [notes/04-order-information-audit.md](notes/04-order-information-audit.md) |
 | 05 | 中级 | 企业级案例-第5章 | 订单信息审核【封装&调试】 | 封装、子流程、全局变量、调试 | [notes/05-encapsulation-and-debugging.md](notes/05-encapsulation-and-debugging.md) |
+| 06 | 中级 | 企业级案例-第6章 | 订单信息审核【让机器人更稳定】 | 异常处理、TryCatch、重试 | [notes/06-make-robot-stable.md](notes/06-make-robot-stable.md) |
+| 07 | 中级 | 企业级案例-第7章 | 订单信息审核【让机器人更高效】 | 断点续跑、退出循环、延迟优化 | [notes/07-make-robot-faster.md](notes/07-make-robot-faster.md) |
 
 ## 约定
 

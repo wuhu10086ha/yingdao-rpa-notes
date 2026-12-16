@@ -137,6 +137,48 @@
         "第4章 搭建实操"
       ],
       "outcome": "把跑通的流程按阶段封装子流程，正确处理参数与全局变量并整跑验证"
+    },
+    {
+      "id": "06",
+      "title": "中级-企业级案例-订单信息审核【让机器人更稳定】",
+      "level": "中级",
+      "chapter": "企业级案例-第6章",
+      "topic": "异常处理与重试",
+      "path": "notes/06-make-robot-stable.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "4分27秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "异常处理",
+        "TryCatch",
+        "重试",
+        "稳定性"
+      ],
+      "prerequisites": [
+        "第5章 封装&调试"
+      ],
+      "outcome": "三层兜底：指令重试、循环体异常隔离、登录段For+Try恢复"
+    },
+    {
+      "id": "07",
+      "title": "中级-企业级案例-订单信息审核【让机器人更高效】",
+      "level": "中级",
+      "chapter": "企业级案例-第7章",
+      "topic": "断点续跑与提效",
+      "path": "notes/07-make-robot-faster.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "3分46秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "断点续跑",
+        "退出循环",
+        "延迟优化",
+        "效率"
+      ],
+      "prerequisites": [
+        "第6章 让机器人更稳定"
+      ],
+      "outcome": "重试成功即退出、跳过已处理行断点续跑、砍执行后延迟保留等待兜底"
     }
   ]
 }
