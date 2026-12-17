@@ -482,6 +482,57 @@
       ],
       "prerequisites": [],
       "outcome": "四象限"
+    },
+    {
+      "id": "25",
+      "title": "我们需要稳定的元素【找到很多元素怎么办】",
+      "level": "中级",
+      "chapter": "稳定元素",
+      "topic": "增加限制条件",
+      "path": "notes/25-too-many-elements-add-constraints.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "3分04秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "元素定位",
+        "多匹配"
+      ],
+      "prerequisites": [],
+      "outcome": "增加限制条件"
+    },
+    {
+      "id": "26",
+      "title": "我们需要稳定的元素【修复后找到很多】",
+      "level": "中级",
+      "chapter": "稳定元素",
+      "topic": "分叉层index",
+      "path": "notes/26-repair-found-many-section-index.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "2分08秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "元素定位",
+        "多匹配"
+      ],
+      "prerequisites": [],
+      "outcome": "分叉层index"
+    },
+    {
+      "id": "27",
+      "title": "我们需要稳定的元素【找到很多-隐藏元素】",
+      "level": "中级",
+      "chapter": "稳定元素",
+      "topic": "xbox-display",
+      "path": "notes/27-hidden-elements-xbox-display.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "2分58秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "元素定位",
+        "多匹配"
+      ],
+      "prerequisites": [],
+      "outcome": "xbox-display"
     }
   ]
 }

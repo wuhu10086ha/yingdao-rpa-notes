@@ -37,6 +37,9 @@
 | 22 | 中级 | 稳定元素 | 手动构建通用元素 | 元素定位、稳定性 | [notes/22-manually-build-generic-element.md](notes/22-manually-build-generic-element.md) |
 | 23 | 中级 | 稳定元素 | 动态元素 | 元素定位、稳定性 | [notes/23-dynamic-element-variable.md](notes/23-dynamic-element-variable.md) |
 | 24 | 中级 | 稳定元素 | 稳定元素总结 | 元素定位、稳定性 | [notes/24-stable-element-summary.md](notes/24-stable-element-summary.md) |
+| 25 | 中级 | 稳定元素 | 找到很多元素怎么办 | 元素定位、多匹配 | [notes/25-too-many-elements-add-constraints.md](notes/25-too-many-elements-add-constraints.md) |
+| 26 | 中级 | 稳定元素 | 修复后找到很多 | 元素定位、多匹配 | [notes/26-repair-found-many-section-index.md](notes/26-repair-found-many-section-index.md) |
+| 27 | 中级 | 稳定元素 | 找到很多-隐藏元素 | 元素定位、多匹配 | [notes/27-hidden-elements-xbox-display.md](notes/27-hidden-elements-xbox-display.md) |
 
 ## 约定
 
