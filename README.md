@@ -40,6 +40,9 @@
 | 25 | 中级 | 稳定元素 | 找到很多元素怎么办 | 元素定位、多匹配 | [notes/25-too-many-elements-add-constraints.md](notes/25-too-many-elements-add-constraints.md) |
 | 26 | 中级 | 稳定元素 | 修复后找到很多 | 元素定位、多匹配 | [notes/26-repair-found-many-section-index.md](notes/26-repair-found-many-section-index.md) |
 | 27 | 中级 | 稳定元素 | 找到很多-隐藏元素 | 元素定位、多匹配 | [notes/27-hidden-elements-xbox-display.md](notes/27-hidden-elements-xbox-display.md) |
+| 28 | 中级 | 稳定元素 | 有些元素不想要-1 | 相似元素 | [notes/28-similar-elements-exclude-unwanted.md](notes/28-similar-elements-exclude-unwanted.md) |
+| 29 | 中级 | 稳定元素 | 复杂练习-日历相似元素 | 相似元素 | [notes/29-complex-exercise-calendar-similar-elements.md](notes/29-complex-exercise-calendar-similar-elements.md) |
+| 30 | 中级 | 稳定元素 | 相似元素剔除不想要的行 | 相似元素 | [notes/30-similar-elements-exclude-unwanted-rows.md](notes/30-similar-elements-exclude-unwanted-rows.md) |
 
 ## 约定
 

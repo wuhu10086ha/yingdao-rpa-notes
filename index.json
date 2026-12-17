@@ -533,6 +533,57 @@
       ],
       "prerequisites": [],
       "outcome": "xbox-display"
+    },
+    {
+      "id": "28",
+      "title": "我们需要稳定的元素【有些元素不想要-1】",
+      "level": "中级",
+      "chapter": "稳定元素",
+      "topic": "分叉层排除子集",
+      "path": "notes/28-similar-elements-exclude-unwanted.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "3分52秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "相似元素",
+        "元素定位"
+      ],
+      "prerequisites": [],
+      "outcome": "分叉层排除子集"
+    },
+    {
+      "id": "29",
+      "title": "我们需要稳定的元素【复杂练习-日历相似元素】",
+      "level": "中级",
+      "chapter": "稳定元素",
+      "topic": "class通配剔除",
+      "path": "notes/29-complex-exercise-calendar-similar-elements.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "4分52秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "相似元素",
+        "元素定位"
+      ],
+      "prerequisites": [],
+      "outcome": "class通配剔除"
+    },
+    {
+      "id": "30",
+      "title": "我们需要稳定的元素【相似元素剔除不想要的行】",
+      "level": "中级",
+      "chapter": "稳定元素",
+      "topic": "行层级收窄",
+      "path": "notes/30-similar-elements-exclude-unwanted-rows.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "2分47秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "相似元素",
+        "元素定位"
+      ],
+      "prerequisites": [],
+      "outcome": "行层级收窄"
     }
   ]
 }
