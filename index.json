@@ -278,6 +278,210 @@
         "11 路径+限制条件"
       ],
       "outcome": "稳定元素=通用路径(可跳节点)+限制条件，校验唯一再保存"
+    },
+    {
+      "id": "13",
+      "title": "我们需要稳定的元素【找不到元素-能校验到】",
+      "level": "中级",
+      "chapter": "稳定元素",
+      "topic": "选错网页对象",
+      "path": "notes/13-element-not-found-wrong-web-page.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "2分47秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "元素定位",
+        "稳定性"
+      ],
+      "prerequisites": [],
+      "outcome": "选错网页对象"
+    },
+    {
+      "id": "14",
+      "title": "我们需要稳定的元素【找不到元素-修复元素】",
+      "level": "中级",
+      "chapter": "稳定元素",
+      "topic": "修复取共性",
+      "path": "notes/14-repair-element.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "3分32秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "元素定位",
+        "稳定性"
+      ],
+      "prerequisites": [],
+      "outcome": "修复取共性"
+    },
+    {
+      "id": "15",
+      "title": "我们需要稳定的元素【找不到元素-手动修复】",
+      "level": "中级",
+      "chapter": "稳定元素",
+      "topic": "属性与位置两轴",
+      "path": "notes/15-manual-repair-element.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "6分24秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "元素定位",
+        "稳定性"
+      ],
+      "prerequisites": [],
+      "outcome": "属性与位置两轴"
+    },
+    {
+      "id": "16",
+      "title": "我们需要稳定的元素【index与index-of-type】",
+      "level": "中级",
+      "chapter": "稳定元素",
+      "topic": "编号口径",
+      "path": "notes/16-index-vs-index-of-type.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "2分29秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "元素定位",
+        "稳定性"
+      ],
+      "prerequisites": [],
+      "outcome": "编号口径"
+    },
+    {
+      "id": "17",
+      "title": "我们需要稳定的元素【神奇的位置-1】",
+      "level": "中级",
+      "chapter": "稳定元素",
+      "topic": "负向位置",
+      "path": "notes/17-negative-index-last-element.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "2分47秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "元素定位",
+        "稳定性"
+      ],
+      "prerequisites": [],
+      "outcome": "负向位置"
+    },
+    {
+      "id": "18",
+      "title": "我们需要稳定的元素【锚点定位】",
+      "level": "中级",
+      "chapter": "稳定元素",
+      "topic": "稳定邻居锚点",
+      "path": "notes/18-anchor-element-location.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "5分45秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "元素定位",
+        "稳定性"
+      ],
+      "prerequisites": [],
+      "outcome": "稳定邻居锚点"
+    },
+    {
+      "id": "19",
+      "title": "我们需要稳定的元素【属性多种匹配方式】",
+      "level": "中级",
+      "chapter": "稳定元素",
+      "topic": "包含通配符正则",
+      "path": "notes/19-attribute-match-modes.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "4分27秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "元素定位",
+        "稳定性"
+      ],
+      "prerequisites": [],
+      "outcome": "包含通配符正则"
+    },
+    {
+      "id": "20",
+      "title": "我们需要稳定的元素【层级不同-table】",
+      "level": "中级",
+      "chapter": "稳定元素",
+      "topic": "目标层截取",
+      "path": "notes/20-table-layer-target-level.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "4分25秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "元素定位",
+        "稳定性"
+      ],
+      "prerequisites": [],
+      "outcome": "目标层截取"
+    },
+    {
+      "id": "21",
+      "title": "我们需要稳定的元素【获取关联元素】",
+      "level": "中级",
+      "chapter": "稳定元素",
+      "topic": "父级子元素位置",
+      "path": "notes/21-related-element-child-position.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "4分04秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "元素定位",
+        "稳定性"
+      ],
+      "prerequisites": [],
+      "outcome": "父级子元素位置"
+    },
+    {
+      "id": "22",
+      "title": "我们需要稳定的元素【手动构建通用元素】",
+      "level": "中级",
+      "chapter": "稳定元素",
+      "topic": "跨页面共性",
+      "path": "notes/22-manually-build-generic-element.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "6分16秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "元素定位",
+        "稳定性"
+      ],
+      "prerequisites": [],
+      "outcome": "跨页面共性"
+    },
+    {
+      "id": "23",
+      "title": "我们需要稳定的元素【动态元素】",
+      "level": "中级",
+      "chapter": "稳定元素",
+      "topic": "属性值引用变量",
+      "path": "notes/23-dynamic-element-variable.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "4分52秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "元素定位",
+        "稳定性"
+      ],
+      "prerequisites": [],
+      "outcome": "属性值引用变量"
+    },
+    {
+      "id": "24",
+      "title": "我们需要稳定的元素【稳定元素总结】",
+      "level": "中级",
+      "chapter": "稳定元素",
+      "topic": "四象限",
+      "path": "notes/24-stable-element-summary.md",
+      "source_type": "课程讲解视频",
+      "source_duration": "3分20秒",
+      "learned_at": "2026-12-17",
+      "tags": [
+        "元素定位",
+        "稳定性"
+      ],
+      "prerequisites": [],
+      "outcome": "四象限"
     }
   ]
 }

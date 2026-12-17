@@ -25,6 +25,18 @@
 | 10 | 中级 | 稳定元素-PART01 | 层级路径与属性 | 层级路径、属性 | [notes/10-element-path-and-attributes.md](notes/10-element-path-and-attributes.md) |
 | 11 | 中级 | 稳定元素-PART01 | 路径+限制条件 | innerText、index | [notes/11-element-path-and-conditions.md](notes/11-element-path-and-conditions.md) |
 | 12 | 中级 | 稳定元素-PART01 | 智能元素 | 通用路径、限制条件 | [notes/12-smart-element-path-constraints.md](notes/12-smart-element-path-constraints.md) |
+| 13 | 中级 | 稳定元素 | 找不到元素-能校验到 | 元素定位、稳定性 | [notes/13-element-not-found-wrong-web-page.md](notes/13-element-not-found-wrong-web-page.md) |
+| 14 | 中级 | 稳定元素 | 找不到元素-修复元素 | 元素定位、稳定性 | [notes/14-repair-element.md](notes/14-repair-element.md) |
+| 15 | 中级 | 稳定元素 | 找不到元素-手动修复 | 元素定位、稳定性 | [notes/15-manual-repair-element.md](notes/15-manual-repair-element.md) |
+| 16 | 中级 | 稳定元素 | index与index-of-type | 元素定位、稳定性 | [notes/16-index-vs-index-of-type.md](notes/16-index-vs-index-of-type.md) |
+| 17 | 中级 | 稳定元素 | 神奇的位置-1 | 元素定位、稳定性 | [notes/17-negative-index-last-element.md](notes/17-negative-index-last-element.md) |
+| 18 | 中级 | 稳定元素 | 锚点定位 | 元素定位、稳定性 | [notes/18-anchor-element-location.md](notes/18-anchor-element-location.md) |
+| 19 | 中级 | 稳定元素 | 属性多种匹配方式 | 元素定位、稳定性 | [notes/19-attribute-match-modes.md](notes/19-attribute-match-modes.md) |
+| 20 | 中级 | 稳定元素 | 层级不同-table | 元素定位、稳定性 | [notes/20-table-layer-target-level.md](notes/20-table-layer-target-level.md) |
+| 21 | 中级 | 稳定元素 | 获取关联元素 | 元素定位、稳定性 | [notes/21-related-element-child-position.md](notes/21-related-element-child-position.md) |
+| 22 | 中级 | 稳定元素 | 手动构建通用元素 | 元素定位、稳定性 | [notes/22-manually-build-generic-element.md](notes/22-manually-build-generic-element.md) |
+| 23 | 中级 | 稳定元素 | 动态元素 | 元素定位、稳定性 | [notes/23-dynamic-element-variable.md](notes/23-dynamic-element-variable.md) |
+| 24 | 中级 | 稳定元素 | 稳定元素总结 | 元素定位、稳定性 | [notes/24-stable-element-summary.md](notes/24-stable-element-summary.md) |
 
 ## 约定
 
